@@ -1,0 +1,16 @@
+# secrets and local data
+.env
+*.db
+*.db-*
+backend/data/
+# toolchains, dependencies, caches, builds
+.tools/
+.venv/
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+*.tsbuildinfo
+.DS_Store
+# the original planning guide; PROJECT_SPEC.md is the maintained copy
+Personal_Follow_Up_Agent_Build_Guide.md
